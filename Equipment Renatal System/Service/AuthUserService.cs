@@ -1,6 +1,6 @@
 ﻿using Equipment_Renatal_System.Domain.Entities;
-using Equipment_Renatal_System.Interface.Repositories;
-using Equipment_Renatal_System.Interface.Services;
+using Equipment_Renatal_System.Domain.Interface.Repositories;
+using Equipment_Renatal_System.Domain.Interface.Services;
 using System;
 using System.Collections.Generic;
 using System.Text;

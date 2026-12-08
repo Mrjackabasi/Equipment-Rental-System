@@ -1,4 +1,4 @@
-﻿using Equipment_Renatal_System.Interface.Services;
+﻿using Equipment_Renatal_System.Domain.Interface.Services;
 using System;
 using System.Collections.Generic;
 using System.Text;
