@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Equipment_Renatal_System.Domain.Enums;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
@@ -6,10 +7,12 @@ namespace Equipment_Renatal_System.Domain.Entities
 {
     public class Equipment:BaseEntities
     {
-        public string EquipmentName  { get; set; }
-        public string EquipmentNumber    { get; set; }
-         public int EquipmentType { get; set; }
-        public decimal EquipmentRentFee { get; set; }
+        public string Name  { get; set; }
+        public decimal DailyRentalPrice    { get; set; }
+         public EquimpentType EquipmentType { get; set; }
+        public decimal EquipmentRent { get; set; }
+        public EquipmentStatus EquipmentStatus { get; set; }
+
 
 
     }
