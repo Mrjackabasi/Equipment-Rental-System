@@ -1,20 +1,25 @@
-﻿using Equipment_Renatal_System.Domain.Interface.Services;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿
+using Equipment_Renatal_System.Repositories.Interfaces;
 
 namespace Equipment_Renatal_System.DataAcces
 {
-    internal class InMemoryStorage<T> : IStorage<T>
+    public class InMemoryStorage<T> : IStorage<T>
     {
+        private readonly List<T> _items = new List<T>();
+
         public List<T> GetAll()
         {
-            throw new NotImplementedException();
+            return new List<T>(_items);
         }
 
-        public void Save()
+        public void Save(List<T> items)
         {
-            throw new NotImplementedException();
+            _items.Clear();
+
+            foreach (T item in items)
+            {
+                _items.Add(item);
+            }
         }
     }
 }

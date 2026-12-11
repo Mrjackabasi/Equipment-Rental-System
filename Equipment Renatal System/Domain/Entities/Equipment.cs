@@ -10,7 +10,7 @@ namespace Equipment_Renatal_System.Domain.Entities
         public string Name  { get; set; }
         public decimal DailyRentalPrice    { get; set; }
          public EquimpentType EquipmentType { get; set; }
-        public decimal EquipmentRent { get; set; }
+        public decimal EquipmentRentAmount { get; set; }
         public EquipmentStatus EquipmentStatus { get; set; }
 
 

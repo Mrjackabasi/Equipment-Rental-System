@@ -7,8 +7,8 @@ namespace Equipment_Renatal_System.Domain.Entities
 {
     public class Rental:BaseEntities
     {
-        public int UserId { get; set; }
-        public int EquipmentId { get; set; }
+        public Guid UserId { get; set; }
+        public Guid EquipmentId { get; set; }
         public DateOnly StartDate { get; set; }
         public DateOnly ExpectedRentalDate { get; set; }
         public DateTime ?   ActualRentalDate { get; set; }

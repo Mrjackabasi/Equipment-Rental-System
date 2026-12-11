@@ -6,6 +6,6 @@ namespace Equipment_Renatal_System.Domain.Entities
 {
     public  class BaseEntities
     {
-        public Guid GuId { get; init; } = new Guid();
+        public Guid Id { get; init; } = Guid.NewGuid();
     }
 }

@@ -9,8 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Exeptions\" />
-    <Folder Include="Dtos\" />
+    <Folder Include="Dtos\User\" />
   </ItemGroup>
 
 </Project>
